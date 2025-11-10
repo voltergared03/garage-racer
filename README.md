@@ -1,4 +1,4 @@
-# 🚗 Garage Racer BMW Service - Сучасний Редизайн 2025
+# 🚗 Garage Racer BMW Service
 
 ## ✨ Основні Особливості
 
@@ -115,24 +115,5 @@ web/
 - Safari 14+
 - Opera 76+
 
-### 📞 Контакти у Львові
-**Філія #1**: вул. Пасічна, 127 - `+38 (032) 288-50-25`  
-**Філія #2**: вул. Ткацька, 31 - `+38 (032) 288-50-24`
 
-### 🎯 Графік роботи
-ПН-ПТ: 10:00-19:00  
-СБ: 10:00-16:00  
-НД: вихідний
 
-### 🔗 Соціальні мережі
-- [Telegram](https://t.me/garage_racer_bmwservice)
-- [Instagram](https://www.instagram.com/vadym_garage_racer/)
-- [YouTube](https://www.youtube.com/c/VadymGarageRacer)
-- [TikTok](https://www.tiktok.com/@vadym_garage_racer)
-
----
-
-**Версія:** 2.0  
-**Дата:** Листопад 2025  
-**Розробник:** AI Assistant  
-**Ліцензія:** Garage Racer BMW Service
